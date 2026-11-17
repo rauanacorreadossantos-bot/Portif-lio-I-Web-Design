@@ -17,19 +17,19 @@ root{
     --escuro: #186b59;
     --maisEscuro: #300322;
     --claro: #f1f6b3;
-    --vidro: rgba(255, 255, 255, 0.1);
+    --vidro: rgba(9, 73, 73, 0.8);
 }
 
 
 Body{
-    Background-color:#300322;
+    Background-color:#186b59;
     color:#f1f6b3;
 }
 
 .navegacao{
     position: fixed;
     top: 0;
-    Background: rgba(15, 23, 42, 0.8);
+    Background: rgba(9, 73, 73, 0.8);
     width: 100%;
     z-index: 100;
     padding: 1.5rem;
@@ -58,9 +58,106 @@ Body{
     bottom: 0;
     left: 0;
     background: linear-gradient(90deg, #df9f58, #186b59);
+    transition: width 0.5s ease;
 }
 
 .menu-link:hover::after{
     width:100%;
+
+}
+
+.cabecalho{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.foto-perfil{
+    width: 350px;
+    height: 350px;
+    box-shadow: 0 0 20px rgba(204, 247, 228, 0.3);
+    border-radius: 50%;
+    border: 4px solid var(--vidro);
+}
+
+h1{
+    font-size: 3.5rem;
+    color:#df9f58 
+    font-weight: bold;
+    margin: 20px;
+}
+
+.cabecalho-sub-titulo{
+    font-size: 1.5rem;
+    color: var(--claro);
+}
+
+.sobre{
+    padding: 6rem 2rem;
+}
+
+.sobre-titulo{
+    font-size: 3rem;
+    color: var (--claro);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.sobre-caixa{
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 16px;
+    border: 1px solid var(--vidro);
+    backdrop-filter: blur(10px);
+    background: rgba(9, 73, 73, 0.8);
+}
+
+.sobre-paragrafo{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.projetos{
+    padding: 6rem 2rem;
+}
+
+.projetos-caixa{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 8rem;
+    max-width: 1200px;
+    margin: 0 auto;   
+}
+
+.projeto-Bolo-fake {
+    background: rgba(9, 73, 73, 0.8);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--vidro);
+    overflow: hidden;
+}
+
+.projetos-titulo{
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.
+
+.projeto-imagem{
+    height: 200px;
+    width: 100%;
+    object-fit:cover;
+}
+
+.paragrafo-projetos{
+    
+}
+
+.info-projetos{
 
 }
